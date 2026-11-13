@@ -1,3 +1,6 @@
+# Generated PlatformIO state
+.pio/
+
 # Generated Arduino / AVR artifacts
 dist/
 build/
