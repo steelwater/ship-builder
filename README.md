@@ -13,7 +13,21 @@ An open-source 1-bit, 128 x 64 spaceship salvage and construction game for origi
 
 See the [roadmap](https://docs.google.com/document/d/1H23HJkdBqy4uwCIjhhreuiGjYhKyxR59JeFosFODVF0/edit) and [changelog](CHANGELOG.md). The roadmap's **2026-11-02 salvage-economy revision supersedes its original milestone order**.
 
-## Build locally
+## Build locally — PlatformIO (recommended)
+
+From the repository root, run:
+
+```bash
+pio run
+```
+
+The compiled HEX will be at `.pio/build/arduboy/firmware.hex`. Load this file in ProjectABE or [Ardens](https://tiberiusbrown.github.io/Ardens/player.html).
+
+The root [`platformio.ini`](platformio.ini) uses the same Arduboy target as Rogue Graveyard. It points PlatformIO to `src/SSSHBRBSK`, keeping the existing Arduino CLI sketch layout. PlatformIO installs the specified Arduboy2 dependency automatically. You do **not** need to run `pio project init`.
+
+To clean and rebuild, use `pio run -t clean && pio run`.
+
+### Alternative: Arduino CLI
 
 Install [Arduino CLI](https://docs.arduino.cc/arduino-cli/installation). On macOS: `brew install arduino-cli`.
 
@@ -46,6 +60,7 @@ Load `dist/SSSHBRBSK.ino.hex` into [Ardens](https://tiberiusbrown.github.io/Arde
 
 ## Repository
 
+- `platformio.ini` — PlatformIO configuration for `pio run`.
 - `src/SSSHBRBSK/SSSHBRBSK.ino` — editor UI and Arduboy drawing/inputs.
 - `src/SSSHBRBSK/ShipModel.h` — canonical 10×4 fixed-array model and part IDs.
 - `docs/milestone-1-testing.md` — simulator acceptance checklist.
