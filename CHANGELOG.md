@@ -11,6 +11,10 @@ Notable work in S.S.S.H.B.R.B.S.K. (Space Ship Salvage Haul Break Restore Build 
 - Parts picker, cursor movement, replacement/removal and part count.
 - Milestone 1 simulator checklist and documented controls.
 
+### Build tooling
+- Added root `platformio.ini` compatible with `pio run` and Arduboy2 6.0.0, matching the Rogue Graveyard workflow.
+- Documented PlatformIO build and `.pio/build/arduboy/firmware.hex` output path in README.
+
 ### Notes
 - Ship data is RAM-only; no EEPROM, economy, salvage inventory or credits in this milestone.
 - Requires CI compilation and user simulator review before milestone closure.
